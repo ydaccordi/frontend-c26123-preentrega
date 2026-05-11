@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Contacto</title>
+</head>
+<body>
+    <header>
+<div class="div-logo">
+    <a class="logo" href="../index.html"><img class="logo-tuco" src="../img/tuco-logo.png" alt="logo tuco"></a>
+</div>
+<nav class="header-nav">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+        <h1 class="titulo-contacto text-secondary">¡Contactame!</h1>
+        <form
+        class="form-contacto"
+        action="https://formspree.io/f/mzdokond"
+        method="POST">
+        <div class="grupo-input">
+            <label for="email">Tu correo:</label>
+            <input id="email" type="email" name="email"/> 
+        </div>
+
+        <div class="grupo-input">
+            <label for="mensaje">Tu mensaje:</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+        </div>
+
+          <!-- your other form fields go here -->
+  <button class="btn btn-form text-button" type="submit">Enviar</button>
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>Este sitio fue realizado por Yael Daccordi para el programa de TalentoTech.</p>
+        <nav>
+            <ul class="footer-list">
+                <li><img src="../img/whatsapp.png" alt="logo-whatsapp"/></li>
+                <li><img src="../img/instagram.png" alt="logo-instagram"/></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>

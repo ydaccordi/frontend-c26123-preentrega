@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-family: "Rubik", sans-serif;
+    font-size: 1.6rem;
+    background: #FCF3E3;
+    color: #013D5A;
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+main{
+    width: 80%;
+    margin: auto;
+    padding-bottom: 2rem;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.15;
+    margin: 3rem 0 0.5rem 0;
+}
+
+h2{
+    color: #025951;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    margin: 3rem 0;    
+}
+
+.btn{
+    border: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+    padding: 1.6rem;
+    border-radius: 1rem;
+}
+
+header, footer{
+    background: #D9A471;
+    color: #FCF3E3;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.div-logo{
+    margin-left: 2rem;    
+}
+
+.logo, .header-nav ul li a{
+    text-decoration: none;
+    font-size: 2.5rem;
+    color: inherit;
+    display: inline-block;
+    padding: 2rem;
+}
+
+.logo-tuco{
+    width: 8rem;
+    height: 9rem;
+    padding: 0.5rem;
+}
+
+.header-nav{
+    margin-right: 2rem;
+}
+
+.header-nav ul,
+footer .footer-list{
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.footer-list li{
+    padding: 1rem;
+}
+
+.footer-list img{
+    width: 4rem;
+    padding: 0.5rem;
+}
+
+/*COLORES*/
+.bg-secondary{
+    background-color: #373D64;
+}
+
+.text-button{
+    color: white;
+}
+
+.text-secondary{
+    color: #013D5A;
+}
+
+/*HOME*/
+.parrafo{
+    width: 80%;
+    text-align: center;
+    font-size: 2rem;
+    padding: 0 1rem;
+}
+
+.contenedor-tarjetas{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card{
+    background-color: #C3BFD8;
+    width: 30rem;
+    border-radius: 1rem;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 2rem;
+}
+
+.card img{
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+/*CONTACTO*/
+.titulo-contacto{
+    margin: 2rem 0;
+}
+
+.form-contacto{
+    background-color: #373D64;
+    color: white;
+    width: 100%;
+    max-width: 60rem;
+    font-size: 2rem;
+    padding: 3rem;
+    border-radius: 1rem;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.grupo-input{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+}
+
+.btn-form{
+    background-color: #C3BFD8;
+}
+
+.grupo-input input, .grupo-input textarea{
+    border: none;
+    background-color: transparent;
+    border-bottom: solid 1px #C3BFD8;
+    margin-bottom: 1rem;
+}
+
+.grupo-input input{
+    min-height: 4rem;
+}
+
+.grupo-input textarea{
+    min-height: 8rem;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    header,
+    footer {
+        flex-direction: column;
+    }
+
+    .header-nav, .div-logo{
+        margin: 0;
+    }
+}
